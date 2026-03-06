@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>Zona Basket 🏀</title>
+  <link rel="icon" href="https://e7.pngegg.com/pngimages/120/407/png-clipart-nba-logo-basketball-font-brand-nba-blue-text.png">
+  <link rel="stylesheet" href="./estilo.css">
+</head>
+<body>
+<section class="inicio" id="inicio"></section>
+<div class="contenedor-principal">
+<nav class="menu-navegacion">
+  <a href="./index.html" class="btn-nav">🏠 Inicio</a>
+  <a href="./form-inscr.html" class="btn-nav">📝Inscripción</a>
+  <a href="./base.html" class="btn-nav">Base</a>
+  <a href="./escolta.html" class="btn-nav">Escolta</a>
+  <a href="./alero.html" class="btn-nav">Alero</a>
+  <a href="./ala-pivot.html" class="btn-nav">Ala-Pívot</a>
+  <a href="./pivot.html" class="btn-nav">Pívot</a>
+</nav>
+
+<nav class="barra-lateral">
+   <!-- Botón para abrir la barra lateral -->
+   <button class="btn-abrir-sidebar" onclick="abrirSidebar()">☰ Menú</button>
+
+   <!-- Overlay (fondo oscuro) -->
+   <div class="overlay" id="overlay" onclick="cerrarSidebar()"></div>
+
+   <!-- Barra lateral -->
+   <div class="barra-lateral" id="barraSidebar">
+       <button class="btn-cerrar" onclick="cerrarSidebar()">×</button>
+    
+      <h2>🏀 Navegación</h2>
+       
+      <ul class="enlaces-sidebar">
+          <li><a href="#inicio" onclick="cerrarSidebar()">🏠 Inicio</a></li>
+          <li><a href="#historia" onclick="cerrarSidebar()">📖 Historia</a></li>
+          <li><a href="#linea-tiempo" onclick="cerrarSidebar()">📅Linea de Tiempo</a></li>
+          <li><a href="#reglas" onclick="cerrarSidebar()">⚡ Reglas</a></li>
+          <li><a href="#posiciones" onclick="cerrarSidebar()">👥 Posiciones</a></li>
+          <li><a href="#competiciones" onclick="cerrarSidebar()">🏆 Competiciones</a></li>
+          <li><a href="#curiosidades" onclick="cerrarSidebar()">🎉 Curiosidades</a></li>
+          <li><a href="#galeria" onclick="cerrarSidebar()">📸Galería</a></li>
+      </ul>
+   </div>
+</nav>
+
+<div class="modoOscuro">
+  <button class="modo" onclick="cambiarModo()">Modo Oscuro</button>
+</div>
+
+<h1>🏀 Zona Basket</h1>
+<section class="historia" id="historia"></section>
+ <img class="balón"src="https://png.pngtree.com/png-vector/20230111/ourmid/pngtree-basketball-logo-png-image_6539532.png" alt="Balón de baloncesto">
+<h3 class="subtitulo">
+    El baloncesto es un deporte de equipo en el que dos conjuntos de cinco jugadores 
+    compiten por introducir el balón en la canasta del equipo contrario. 
+    Es uno de los deportes más populares en el mundo.
+</h3>
+<div class="caja historia">
+  <h2>📖 Historia</h2>
+<section class="linea-tiempo" id="linea-tiempo"></section>
+  <p>
+    Fue inventado en 1891 por <strong>James Naismith</strong> en Springfield, Estados Unidos, 
+    como una actividad para mantener a los estudiantes en forma durante el invierno.
+  </p>
+<p><a href="https://es.wikipedia.org/wiki/James_Naismith" target="_blank"><img src="https://s2.ppllstatics.com/hoy/www/pre2017/multimedia/RC/201401/20/Media/GF0UXV11--647x350.jpg" alt="James Naismith"></a></p>
+</div>
+<h2>📅 Línea de Tiempo del Baloncesto</h2>
+<div class="timeline">
+  <div class="timeline-item">
+    <div class="timeline-fecha">1891</div>
+    <div class="timeline-contenido">
+      <h3>Nacimiento del baloncesto</h3>
+      <p>James Naismith inventa el baloncesto en Springfield, Massachusetts, usando cestas de melocotones clavadas en las paredes del gimnasio.</p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fecha">1936</div>
+    <div class="timeline-contenido">
+      <h3>Baloncesto olímpico</h3>
+      <p>El baloncesto se convierte en deporte olímpico oficial en los Juegos de Berlín. Estados Unidos gana la primera medalla de oro.</p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fecha">1946</div>
+    <div class="timeline-contenido">
+      <h3>Fundación de la NBA</h3>
+      <p>Se funda la BAA (Basketball Association of America) que en 1949 se fusiona con la NBL para crear la NBA.</p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fecha">1957</div>
+    <div class="timeline-contenido">
+      <h3>Inicio de la dinastía Celtics</h3>
+      <p>Los Boston Celtics comienzan su histórica racha de 11 campeonatos en 13 años con Bill Russell.</p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fecha">1979</div>
+    <div class="timeline-contenido">
+      <h3>Introducción de la línea de tres puntos</h3>
+      <p>La NBA adopta oficialmente la línea de tres puntos, cambiando para siempre la estrategia del juego.</p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fecha">1984</div>
+    <div class="timeline-contenido">
+      <h3>Llegada de Jordan y la era moderna</h3>
+      <p>Michael Jordan es seleccionado por los Chicago Bulls, marcando el inicio de una nueva era dorada para la NBA.</p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fecha">1992</div>
+    <div class="timeline-contenido">
+      <h3>El Dream Team</h3>
+      <p>El primer equipo olímpico estadounidense con jugadores NBA domina Barcelona 92, globalizando el baloncesto.</p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fecha">2006</div>
+    <div class="timeline-contenido">
+      <h3>España campeona del mundo</h3>
+      <p>La selección española gana su primer Mundial de Baloncesto en Japón, iniciando una era dorada del baloncesto español.</p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fecha">2016</div>
+    <div class="timeline-contenido">
+      <h3>Récord de los Warriors</h3>
+      <p>Golden State Warriors establece el récord de 73 victorias en temporada regular, revolucionando el juego con el tiro de tres.</p>
+    </div>
+  </div>
+<section class="reglas" id="reglas"></section>
+  <div class="timeline-item">
+    <div class="timeline-fecha">2024</div>
+    <div class="timeline-contenido">
+      <h3>Baloncesto global</h3>
+      <p>El baloncesto se consolida como uno de los deportes más populares del mundo, con más de 450 millones de jugadores en todo el planeta.</p>
+    </div>
+  </div>
+</div>
+<div class="caja">
+  <h2>⚡ Reglas Básicas</h2>
+<section class="posiciones" id="posiciones"></section>
+  <ul>
+    <li>El partido se divide en 4 cuartos de 10 minutos (FIBA) o 12 minutos (NBA).</li>
+    <li>Una canasta puede valer 1 (tiro libre), 2 o 3 puntos.</li>
+    <li>El balón debe botarse (driblar) mientras se avanza.</li>
+    <li>Cada equipo juega con 5 jugadores en la cancha y hasta 7 en el banquillo.</li>
+    <li>El objetivo es conseguir más puntos que el rival.</li>
+  </ul>
+</div>
+<div class="caja">
+  <h2>👥 Posiciones de Juego</h2>
+  <ol>
+    <li><p><a href="file:///D:/Web%20trabajo/base.html" target="_blank"><strong>Base:</strong></a> organiza el ataque del equipo,generalmente el jugador más rápido y que mejor manejo de balón tiene.</li></p>
+    <li><p><a href="file:///D:/Web%20trabajo/escolta.html" target="_blank"><strong>Escolta:</strong></a> especialista en tiros exteriores.</li></p>
+    <li><p><a href="file:///D:/Web%20trabajo/alero.html" target="_blank"><strong>Alero:</strong></a> jugador versátil en ataque y defensa.</li></p>
+    <li><p><a href="file:///D:/Web%20trabajo/ala-pivot.html" target="_blank"><strong>Ala-Pívot:</strong></a> fuerte en rebotes y defensa interior.</li></p>
+    <li><p><a href="file:///D:/Web%20trabajo/pivot.html" target="_blank"><strong>Pívot:</strong></a> jugador más alto, protector del aro y principal atacante de la pintura.</li></p>
+  </ol>
+<section class="competiciones" id="competiciones"></section>
+  <p><a href="https://es.wikipedia.org/wiki/Posiciones_del_baloncesto" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Posiciones_del_baloncesto.png/1200px-Posiciones_del_baloncesto.png" alt="Posiciones en baloncesto"></a></p>
+</div>
+<div class="caja">
+  <h2>🏆Principales competiciones</h2>
+  <div class="competicion">
+    <h2>NBA:</h2> 
+    <ul>
+      <li>La principal liga profesional de baloncesto en Norteamérica, considerada la más importante del mundo.</li>
+      <li><strong>Jugadores destacados:</strong> Stephen Curry, LeBron James, Nikola Jokić, Luka Dočić, Giannis Antetokoumpo, Kevin Durant. </li>
+      <li><strong>Equipos destacados:</strong> Golden State Warriors, Los Ángeles Lakers, Oklahoma City Thunder, Boston Celtics.</li>
+      <br>
+    </ul>
+  </div>
+  <div class="competicion">
+    <h2>Euroliga</h2>
+    <ul>
+      <li>La máxima competición de clubes de baloncesto en Europa, que enfrenta a los mejores equipos del continente.</li>
+      <li><strong>Jugadores destacados:</strong> Facundo Campazzo, Mario Hezonja, Kendrick Nunn, Mike James, Edy Tavares, Chima Moneke, Jean Montero.</li>
+      <li><strong>Equipos destacados:</strong> Estrella Roja de Belgrado, Real Madrid, Barça, Maccabi Tel Aviv, Zalgiris, Partizan, Panathinaikos, Olympiakos, Fenerbahce.</li>
+      <br>
+    </ul> 
+  </div>
+  <div class="competicion">
+    <h2>Mundial de baloncesto FIBA</h2>
+    <ul>
+      <li>Es la competición internacional más prestigiosa a nivel mundial de selecciones nacionales, celebrada cada cuatro años.</li>
+      <li><strong>Jugadores destacados:</strong>Dennis Schröder, Luka Dončić, Shai Gilgeus-Alexander, Lauri Markkanen, Franz Wagner.</li>
+      <li><strong>Equipos destacados:</strong>Alemania, Canadá, España, Grecia, Finlandia, Turquía, Francia.</li>
+      <br>
+    </ul>
+  </div>
+</div>
+<div class="caja">
+  <h2>🌟 Jugadores Destacados</h2>
+<section class="curiosidades" id="curiosidades"></section>
+  <ul>
+    <li>Michael Jordan – Ícono del baloncesto mundial, para muchos el mejor jugador de toda la historia.</li>
+    <li>LeBron James – Considerado uno de los mejores jugadores de la era moderna.</li>
+    <li>Kobe Bryant – Leyenda de Los Ángeles Lakers y del baloncesto estadounidense.</li>
+    <li>Stephen Curry – Mejor tirador de toda la historia y problablemente el jugador más influyente de la historia del baloncesto.</li>
+  </ul>
+</div>
+<div class="caja">
+  <h2>🎉 Curiosidades</h2>
+ <ul>
+  <li><strong>Materiales iniciales:</strong> Al principio se jugaba con un balón de fútbol y las canastas eran cestas de melocotones que se debían vaciar después de cada anotación, ya que no tenían un agujero en el fondo. El primer balón específico de baloncesto se creó hasta 1894.</li> 
+  <li><strong>Reglas iniciales:</strong> Una de las reglas originales era que los jugadores no podían correr con el balón, sino que tenían que pasarlo desde donde lo recibían. Tampoco se permitía el contacto físico. </li>
+  <li><strong>El partido con más puntos en la NBA:</strong> El partido con mayor puntuación en la historia de la NBA fue entre los Denver Nuggets y los Detroit Pistons, con un resultado de 186 a 184. </li> 
+  <li><strong>Récord de anotación:</strong> El récord de puntos en un solo partido lo ostenta Wilt Chamberlain, con 100 puntos en 1962. </li>
+  <li><strong>Participación olímpica:</strong> El baloncesto se convirtió en deporte olímpico oficial en los Juegos de Berlín de 1936. </li>
+  <li><strong>Jugadores:</strong> El jugador más alto en la historia de la NBA fue Manute Bol, con 231 cm, y el más bajo fue Muggsy Bogues, con 160 cm. Además, jugaron juntos durante la temporada 87-88. </li>
+  <li><strong>El triple:</strong> La línea de tres puntos no existió hasta 1979, por lo que todos los tiros valían dos puntos sin importar la distancia. </li>
+  <li><strong>Los tableros:</strong> Los primeros tableros se añadieron en 1893 para evitar que el público interfiriera en el juego. </li>
+</ul>
+
+  <a href="https://www.feb.es/2016/12/15/baloncesto/primer-partido-tal-vez-1891/67766.aspx" target="_blank"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ4dfR2y-g-UE0I07oXYf9ZjxeQMXboIK_tQ&s" alt="Partido de baloncesto"></a>
+</div>
+<section class="galeria" id="galeria"></section>
+</div>
+<h2>📸Galería momentos Históricos</h2>
+<div class="galeria">
+  <div class="galeria-item">
+    <img src="https://www.basketsession.com/statics/uploads/2015/11/warriors-curry-iguodala-green-barnes.jpg" alt="Warriors 2016">
+    <div class="galeria-descripcion">
+      <h4>Golden State Warriors 2015-16</h4>
+      <p>Mejor record histórico de la NBA (73-9)</p>
+    </div>
+  </div>
+  <div class="galeria-item">
+    <img src="https://e00-marca.uecdn.es/assets/multimedia/imagenes/2018/06/14/15289587333620.jpg" alt="The last shot">
+    <div class="galeria-descripcion">
+      <h4>"The last shot"</h4>
+      <p>Tiro icónico de Michael Jordan en el 6º partido de las finales de 1998</p>
+    </div>
+  </div>
+  <div class="galeria-item">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Wilt_Chamberlain_100_Point_Game_1962_%28original%29.jpg" alt="100 puntos Wilt Chamberlain">
+    <div class="galeria-descripcion">
+      <h4>100 Puntos</h4>
+      <p>Wilt Chamberlain anotó 100 puntos en 1962</p>
+    </div>
+  </div>
+  <div class="galeria-item">
+    <img src="https://i.ytimg.com/vi/bgw6j2CpRkE/maxresdefault.jpg" alt="Tracy McGrady">
+    <div class="galeria-descripcion">
+      <h4>13 puntos en 33 segundos</h4>
+      <p>Tracy McGrady anotó 13 puntos en 33 segundos en 2004</p>
+    </div>
+  </div>
+  <div class="galeria-item">
+    <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm04jVR-OojYqjjQ-g7ELWeWwGDW9eDyDHaw&s" alt="MVP">
+    <div class="galeria-descripcion">
+      <h4>MVP unánime</h4>
+      <p>Stephen Curry ganó en 2016 el primer y único MVP unánime de la historia</p>
+    </div>
+  </div>
+</div>
+  <footer>
+    <p>© 2025-26 Zona Basket</p>
+  </footer>
+  <script src="web.js"></script>
+    <a href="./estats.html" style="position:fixed;bottom:28px;left:20px;z-index:9999;background:linear-gradient(135deg,#F53029,#3C7A89);color:white;text-decoration:none;padding:12px 20px;border-radius:30px;font-size:16px;font-weight:bold;box-shadow:0 4px 14px rgba(0,0,0,0.35);transition:all 0.3s ease;display:flex;align-items:center;gap:8px;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 8px 20px rgba(0,0,0,0.4)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 14px rgba(0,0,0,0.35)'">📊 Estadísticas</a>
+</body>
+</html>

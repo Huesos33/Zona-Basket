@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Calculadora estadísticas 🏀</title>
+    <link rel="icon" href="https://e7.pngegg.com/pngimages/120/407/png-clipart-nba-logo-basketball-font-brand-nba-blue-text.png">
+    <link rel="stylesheet" href="./estats.css">
+</head>
+<body>
+<div class="modoOscuro">
+  <button class="modo" onclick="cambiarModo()">Modo Oscuro</button>
+</div>
+<nav class="menu-navegacion">
+      <a href="./index.html" class="btn-nav">🏠 Inicio</a>
+      <a href="./form-inscr.html" class="btn-nav">📝Inscripción</a>
+      <a href="./base.html" class="btn-nav">Base</a>
+      <a href="./escolta.html" class="btn-nav">Escolta</a>
+      <a href="./alero.html" class="btn-nav">Alero</a>
+      <a href="./ala-pivot.html" class="btn-nav">Ala-Pívot</a>
+      <a href="./pivot.html" class="btn-nav">Pívot</a>
+</nav>
+<div class="calc-container">
+    <h1>📊 Calculadora de Estadísticas</h1>
+    
+    <div class="stats-grid">
+      <div class="stat-input">
+        <label for="puntos">Puntos Anotados</label>
+        <input type="number" id="puntos" min="0" value="0">
+      </div>
+      
+      <div class="stat-input">
+        <label for="tirosIntentados">Tiros de 2 Intentados</label>
+        <input type="number" id="tirosIntentados" min="0" value="0">
+      </div>
+      
+      <div class="stat-input">
+        <label for="tirosTotales">Tiros de 2 Anotados</label>
+        <input type="number" id="tirosTotales" min="0" value="0">
+      </div>
+      
+      <div class="stat-input">
+        <label for="triplesAnotados">Triples Anotados</label>
+        <input type="number" id="triplesAnotados" min="0" value="0">
+      </div>
+      
+      <div class="stat-input">
+        <label for="triplesIntentados">Triples Intentados</label>
+        <input type="number" id="triplesIntentados" min="0" value="0">
+      </div>
+      
+      <div class="stat-input">
+        <label for="tirosLibresAnotados">Tiros Libres Anotados</label>
+        <input type="number" id="tirosLibresAnotados" min="0" value="0">
+      </div>
+      
+      <div class="stat-input">
+        <label for="tirosLibresIntentados">Tiros Libres Intentados</label>
+        <input type="number" id="tirosLibresIntentados" min="0" value="0">
+      </div>
+      
+      <div class="stat-input">
+        <label for="rebotes">Rebotes</label>
+        <input type="number" id="rebotes" min="0" value="0">
+      </div>
+      
+      <div class="stat-input">
+        <label for="asistencias">Asistencias</label>
+        <input type="number" id="asistencias" min="0" value="0">
+      </div>
+      
+      <div class="stat-input">
+        <label for="robos">Robos</label>
+        <input type="number" id="robos" min="0" value="0">
+      </div>
+      
+      <div class="stat-input">
+        <label for="tapones">Tapones</label>
+        <input type="number" id="tapones" min="0" value="0">
+      </div>
+      
+      <div class="stat-input">
+        <label for="perdidas">Pérdidas de Balón</label>
+        <input type="number" id="perdidas" min="0" value="0">
+      </div>
+    </div>
+    
+    <div class="buttons">
+      <button onclick="calcular()">📈 Calcular Estadísticas</button>
+      <button onclick="limpiar()">🔄 Limpiar</button>
+    </div>
+    
+    <div id="resultados"></div>
+</div>
+<script src="web.js"></script>
+</body>
+</html>

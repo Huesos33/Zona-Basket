@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>Posición 1: Base (Point Guard)</title>
+  <link rel="icon" href="https://e7.pngegg.com/pngimages/120/407/png-clipart-nba-logo-basketball-font-brand-nba-blue-text.png">
+  <link rel="stylesheet" href="./estilo.css">
+</head>
+<body>
+  <div class="modoOscuro">
+    <button class="modo" onclick="cambiarModo()">Modo Oscuro</button>
+  </div>  
+<div class="contenedor-principal">
+<nav class="menu-navegacion">
+  <a href="./index.html" class="btn-nav">🏠 Inicio</a>
+  <a href="./form-inscr.html" class="btn-nav">📝Inscripción</a>
+  <a href="./base.html" class="btn-nav">Base</a>
+  <a href="./escolta.html" class="btn-nav">Escolta</a>
+  <a href="./alero.html" class="btn-nav">Alero</a>
+  <a href="./ala-pivot.html" class="btn-nav">Ala-Pívot</a>
+  <a href="./pivot.html" class="btn-nav">Pívot</a>
+</nav>
+<nav class="barra-lateral">
+  <!-- Botón para abrir la barra lateral -->
+  <button class="btn-abrir-sidebar" onclick="abrirSidebar()">☰ Menú</button>
+
+  <!-- Overlay (fondo oscuro) -->
+  <div class="overlay" id="overlay" onclick="cerrarSidebar()"></div>
+
+  <!-- Barra lateral -->
+  <div class="barra-lateral" id="barraSidebar">
+      <button class="btn-cerrar" onclick="cerrarSidebar()">×</button>
+   
+     <h2>🏀 Navegación</h2>
+      
+     <ul class="enlaces-sidebar">
+         <li><a href="#funciones" onclick="cerrarSidebar()">Funciones</a></li>
+         <li><a href="#referentes" onclick="cerrarSidebar()">Referentes</a></li>
+         <li><a href="#entrenamiento" onclick="cerrarSidebar()">Entrenamiento</a></li>
+         <li><a href="#galeria" onclick="cerrarSidebar()">📸Galería</a></li>
+     </ul>
+  </div>
+</nav>
+<section class="funciones" id="funciones"></section>
+<h1>Posición 1: Base (Point Guard)</h1>
+<h3 class="subtitulo">La posición de base (Point Guard en inglés) la suele ocupar el jugador más pequeño y rápido del equipo. Además es el que mejor manejo de balón tiene, el mejor pasador y tiene una buena habilidad en tiros y penetraciones. Suele tener más dificultades en defensa y tiro interior.</h3>
+<br>
+<div class="caja">
+<section class="referentes" id="referentes"></section>
+<h2>Funciones del base</h2>
+<ul>
+  <li><strong>Organiza</strong> el juego del equipo en ataque y en defensa.</li>
+  <li>Es el <strong>lider</strong> del equipo.</li>
+  <li>Se asegura de que todos cumplan su <strong>cometido</strong> en la cancha.</li>
+  <li>Marca el <strong>ritmo</strong> de juego y las <strong>jugadas</strong> ensalladas.</li>
+</ul>
+</div>
+<div class="caja">
+<section class="entrenamiento" id="entrenamiento"></section>
+<h2>Referentes de la posición</h2>
+<ul>
+  <li><strong>Stephen Curry:</strong> El mejor de la historia en esta posición, rebolucionó el baloncesto mundial con su increíble habilidad en los triples.</li>
+  <li><strong>Earving "Magic" Jhonson:</strong> El mejor base puro de la historia. Tenía una gran habilidad para pasar el balón.</li>
+  <li><strong>Ricky Rubio:</strong> Referente español en la posición de base con una prolífica carrera tanto en la NBA como en el baloncesto europeo.</li>
+</ul>
+</div>
+<div class="seccion-entrenamiento">
+  <h2>Entrenamiento para bases</h2>
+  
+  <div class="ejercicio-card">
+    <h3>🎯 Manejo de balón</h3>
+    <p class="duracion">Duración: 20 minutos diarios</p>
+    <ul class="lista-ejercicios">
+      <li>Dribbling con dos balones simultáneamente (5 min)</li>
+      <li>Cambios de mano: entre piernas, por la espalda (5 min)</li>
+      <li>Dribbling con gafas de visión periférica (5 min)</li>
+      <li>Circuito de conos con cambios de ritmo (5 min)</li>
+    </ul>
+  </div>
+
+  <div class="ejercicio-card">
+    <h3>🎯 Pases y visión de juego</h3>
+    <p class="duracion">Duración: 15 minutos</p>
+    <ul class="lista-ejercicios">
+      <li>Pases en movimiento con compañero</li>
+      <li>Pases de béisbol a larga distancia</li>
+      <li>Pases picados en diferentes ángulos</li>
+      <li>Ejercicios de "no look pass" (pase sin mirar)</li>
+    </ul>
+  </div>
+
+  <div class="ejercicio-card">
+    <h3>🎯 Tiro exterior</h3>
+    <p class="duracion">Duración: 20 minutos</p>
+    <ul class="lista-ejercicios">
+      <li>50 tiros desde el perímetro (distintas posiciones)</li>
+      <li>Tiros tras dribbling y parada</li>
+      <li>Tiros en situación de fatiga</li>
+      <li>Tiros libres: 25 repeticiones</li>
+    </ul>
+  </div>
+
+  <div class="ejercicio-card">
+    <h3>🎯 Velocidad y agilidad</h3>
+    <p class="duracion">Duración: 15 minutos</p>
+    <ul class="lista-ejercicios">
+      <li>Sprints de 20 metros (10 repeticiones)</li>
+      <li>Ejercicios de escalera de agilidad</li>
+      <li>Cambios de dirección explosivos</li>
+      <li>Trabajo de pies defensivos</li>
+    </ul>
+  </div>
+</div>
+</div>
+<section class="galeria" id="galeria"></section>
+<h2>📸Galería de Bases Históricos</h2>
+<div class="galeria">
+  <div class="galeria-item">
+    <img src="https://images.eurohoops.net/2025/03/d76e94b6-stephen-curry-golden-state-warriors.jpeg" alt="Stephen Curry">
+    <div class="galeria-descripcion">
+      <h4>Stephen Curry</h4>
+      <p>Mejor tirador de la Historia</p>
+    </div>
+  </div>
+  <div class="galeria-item">
+    <img src="https://www.aarp.org/content/dam/aarp/entertainment/television/2022/04/1140-magic-johnson-lakers-esp.jpg" alt="Magic Johnson">
+    <div class="galeria-descripcion">
+      <h4>Magic Jhonson</h4>
+      <p>2º mejor base de la Historia</p>
+    </div>
+  </div>
+    <div class="galeria-item">
+      <img src="https://imgresizer.eurosport.com/unsafe/1200x0/filters:format(jpeg)/origin-imgresizer.eurosport.com/2019/09/13/2675455-55331410-2560-1440.jpg" alt="Ricky Rubio">
+      <div class="galeria-descripcion">
+        <h4>Ricky Rubio</h4>
+        <p>Mejor base español de la Historia</p>
+      </div>
+   </div>
+</div>
+<script src="web.js"></script>
+    <a href="./estats.html" style="position:fixed;bottom:28px;left:20px;z-index:9999;background:linear-gradient(135deg,#F53029,#3C7A89);color:white;text-decoration:none;padding:12px 20px;border-radius:30px;font-size:16px;font-weight:bold;box-shadow:0 4px 14px rgba(0,0,0,0.35);transition:all 0.3s ease;display:flex;align-items:center;gap:8px;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 8px 20px rgba(0,0,0,0.4)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 14px rgba(0,0,0,0.35)'">📊 Estadísticas</a>
+</body>

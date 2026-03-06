@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de inscripción</title>
+    <link rel="icon" href="https://e7.pngegg.com/pngimages/120/407/png-clipart-nba-logo-basketball-font-brand-nba-blue-text.png">
+    <link rel="stylesheet" href="estilo-form.css">
+</head>
+<body>
+    <div class="modoOscuro">
+        <button class="modo" onclick="cambiarModo()">Modo Oscuro</button>
+    </div>  
+<nav class="barra-lateral">
+    <!-- Botón para abrir la barra lateral -->
+    <button class="btn-abrir-sidebar" onclick="abrirSidebar()">☰ Menú</button>
+ 
+    <!-- Overlay (fondo oscuro) -->
+    <div class="overlay" id="overlay" onclick="cerrarSidebar()"></div>
+ 
+    <!-- Barra lateral -->
+    <div class="barra-lateral" id="barraSidebar">
+        <button class="btn-cerrar" onclick="cerrarSidebar()">×</button>
+     
+       <h2>🏀 Navegación</h2>
+        
+       <ul class="enlaces-sidebar">
+           <li><a href="#Datos" onclick="cerrarSidebar()">Datos personales</a></li>
+           <li><a href="#posicion" onclick="cerrarSidebar()">Posición y físico</a></li>
+           <li><a href="#nivel" onclick="cerrarSidebar()">Nivel y esperiencia</a></li>
+           <li><a href="#habilidades" onclick="cerrarSidebar()">Habilidades</a></li>
+           <li><a href="#jugadores" onclick="cerrarSidebar()">Jugadores favoritos</a></li>
+           <li><a href="#personalizacion" onclick="cerrarSidebar()">Personalización</a></li>
+       </ul>
+    </div>
+</nav>    
+<div class="contenedor-principal1">
+<nav class="menu-navegacion">
+    <a href="./index.html" class="btn-nav">🏠 Inicio</a>
+    <a href="./form-inscr.html" class="btn-nav">📝Inscripción</a>
+    <a href="./base.html" class="btn-nav">Base</a>
+    <a href="./escolta.html" class="btn-nav">Escolta</a>
+    <a href="./alero.html" class="btn-nav">Alero</a>
+    <a href="./ala-pivot.html" class="btn-nav">Ala-Pívot</a>
+    <a href="./pivot.html" class="btn-nav">Pívot</a>
+</nav>
+<section class="Datos" id="Datos"></section>
+<h1>🏀 Zona Basket</h1>
+            <p class="subtitulo">Registro Completo de Jugador - Únete a nuestra comunidad</p>
+        </div>
+        <form id="formularioCompleto" onsubmit="procesarFormulario(event)">
+            
+            <!-- SECCIÓN 1: DATOS PERSONALES -->
+            <div class="seccion">
+                <h2 class="titulo-seccion">👤 Datos Personales</h2>
+                
+                <div class="fila-doble">
+                    <div class="grupo-campo">
+                        <label for="nombre">
+                            <span class="icono-label">📝 Nombre completo</span>
+                            <span class="badge">Requerido</span>
+                        </label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Ej: Juan Pérez García">
+                    </div>
+                    
+                    <div class="grupo-campo">
+                        <label for="usuario">
+                            <span class="icono-label">🎮 Nombre de usuario</span>
+                            <span class="badge">Requerido</span>
+                        </label>
+                        <input type="text" id="usuario" name="usuario" required placeholder="MiUsuario23">
+                    </div>
+                </div>
+
+                <div class="fila-doble">
+                    <div class="grupo-campo">
+                        <label for="email">
+                            <span class="icono-label">📧 Email</span>
+                            <span class="badge">Requerido</span>
+                        </label>
+                        <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                    </div>
+                    
+                    <div class="grupo-campo">
+                        <label for="telefono">
+                            <span class="icono-label">📱 Teléfono</span>
+                        </label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="+34 600 123 456">
+                    </div>
+                </div>
+
+                <div class="fila-triple">
+                    <div class="grupo-campo">
+                        <label for="edad">
+                            <span class="icono-label">🎂 Edad</span>
+                        </label>
+                        <input type="number" id="edad" name="edad" min="5" max="100" placeholder="Ej: 25">
+                    </div>
+                    
+                    <div class="grupo-campo">
+                        <label for="fecha">
+                            <span class="icono-label">📅 Fecha de nacimiento</span>
+                        </label>
+                        <input type="date" id="fecha" name="fecha">
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="password">
+                            <span class="icono-label">🔒 Contraseña</span>
+                        </label>
+                        <input type="password" id="password" name="password" placeholder="••••••••">
+                    </div>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="web">
+                        <span class="icono-label">🌐 Tu sitio web o Instagram</span>
+                    </label>
+                    <input type="url" id="web" name="web" placeholder="https://instagram.com/usuario">
+                </div>
+    <section class="posicion" id="posicion"></section>
+            </div>
+
+            <!-- SECCIÓN 2: POSICIÓN Y CARACTERÍSTICAS -->
+            <div class="seccion">
+                <h2 class="titulo-seccion">🎯 Posición y Características Físicas</h2>
+                
+                <div class="grupo-campo">
+                    <label>
+                        <span class="icono-label">🏀 Posición favorita</span>
+                        <span class="badge">Requerido</span>
+                    </label>
+                    <div class="grupo-tarjetas">
+                        <label class="tarjeta-opcion">
+                            <input type="radio" name="posicion" value="base" required>
+                            <span class="icono-tarjeta">🎮</span>
+                            <span class="texto-tarjeta">Base</span>
+                        </label>
+                        <label class="tarjeta-opcion">
+                            <input type="radio" name="posicion" value="escolta">
+                            <span class="icono-tarjeta">🎯</span>
+                            <span class="texto-tarjeta">Escolta</span>
+                        </label>
+                        <label class="tarjeta-opcion">
+                            <input type="radio" name="posicion" value="alero">
+                            <span class="icono-tarjeta">⚡</span>
+                            <span class="texto-tarjeta">Alero</span>
+                        </label>
+                        <label class="tarjeta-opcion">
+                            <input type="radio" name="posicion" value="alapivot">
+                            <span class="icono-tarjeta">💪</span>
+                            <span class="texto-tarjeta">Ala-Pívot</span>
+                        </label>
+                        <label class="tarjeta-opcion">
+                            <input type="radio" name="posicion" value="pivot">
+                            <span class="icono-tarjeta">🏔️</span>
+                            <span class="texto-tarjeta">Pívot</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="grupo-campo">
+                    <label>
+                        <span class="icono-label">📏 Tu altura aproximada</span>
+                    </label>
+                    <div class="contenedor-rango">
+                        <input type="range" id="altura" name="altura" min="150" max="220" value="180" 
+                               oninput="document.getElementById('alturaValor').textContent = this.value + ' cm'">
+                        <span class="valor-rango" id="alturaValor">180 cm</span>
+                    </div>
+                </div>
+
+                <div class="fila-doble">
+                    <div class="grupo-campo">
+                        <label for="experiencia">
+                            <span class="icono-label">⏱️ Años de experiencia</span>
+                        </label>
+                        <select id="experiencia" name="experiencia">
+                            <option value="">-- Selecciona --</option>
+                            <option value="0-1">Menos de 1 año</option>
+                            <option value="1-3">1-3 años</option>
+                            <option value="3-5">3-5 años</option>
+                            <option value="5-10">5-10 años</option>
+                            <option value="10+">Más de 10 años</option>
+                        </select>
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label>
+                            <span class="icono-label">💯 Nivel de juego</span>
+                        </label>
+                        <div class="contenedor-rango">
+                            <input type="range" id="nivel" name="nivel" min="1" max="10" value="5" 
+                                   oninput="document.getElementById('nivelValor').textContent = this.value + '/10'">
+                            <span class="valor-rango" id="nivelValor">5/10</span>
+                        </div>
+                    </div>
+                </div>
+    <section class="nivel" id="nivel"></section>
+            </div>
+
+            <!-- SECCIÓN 3: NIVEL Y EXPERIENCIA -->
+            <div class="seccion">
+                <h2 class="titulo-seccion">⭐ Nivel y Experiencia</h2>
+                
+                <div class="grupo-campo">
+                    <label>
+                        <span class="icono-label">🎖️ Nivel de experiencia</span>
+                        <span class="badge">Requerido</span>
+                    </label>
+                    <div class="grupo-tarjetas">
+                        <label class="tarjeta-opcion">
+                            <input type="radio" name="nivelExp" value="principiante" required>
+                            <span class="icono-tarjeta">🌱</span>
+                            <span class="texto-tarjeta">Principiante</span>
+                        </label>
+                        <label class="tarjeta-opcion">
+                            <input type="radio" name="nivelExp" value="intermedio">
+                            <span class="icono-tarjeta">🔥</span>
+                            <span class="texto-tarjeta">Intermedio</span>
+                        </label>
+                        <label class="tarjeta-opcion">
+                            <input type="radio" name="nivelExp" value="avanzado">
+                            <span class="icono-tarjeta">⚡</span>
+                            <span class="texto-tarjeta">Avanzado</span>
+                        </label>
+                        <label class="tarjeta-opcion">
+                            <input type="radio" name="nivelExp" value="profesional">
+                            <span class="icono-tarjeta">🏆</span>
+                            <span class="texto-tarjeta">Profesional</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="grupo-campo">
+                    <label>
+                        <span class="icono-label">📆 Disponibilidad para entrenar</span>
+                    </label>
+                    <div class="grupo-tarjetas">
+                        <label class="tarjeta-opcion">
+                            <input type="radio" name="disponibilidad" value="diario">
+                            <span class="icono-tarjeta">💪</span>
+                            <span class="texto-tarjeta">Diario</span>
+                        </label>
+                        <label class="tarjeta-opcion">
+                            <input type="radio" name="disponibilidad" value="3-4-dias">
+                            <span class="icono-tarjeta">📅</span>
+                            <span class="texto-tarjeta">3-4 días/semana</span>
+                        </label>
+                        <label class="tarjeta-opcion">
+                            <input type="radio" name="disponibilidad" value="fines">
+                            <span class="icono-tarjeta">🎯</span>
+                            <span class="texto-tarjeta">Fines de semana</span>
+                        </label>
+                    </div>
+                </div>
+    <section class="habilidades" id="habilidades"></section>
+            </div>
+
+            <!-- SECCIÓN 4: HABILIDADES -->
+            <div class="seccion">
+                <h2 class="titulo-seccion">🎯 Tus Habilidades</h2>
+                
+                <div class="grupo-campo">
+                    <label>
+                        <span class="icono-label">✨ Selecciona tus mejores habilidades</span>
+                    </label>
+                    <div class="lista-checkbox">
+                        <label class="item-checkbox">
+                            <input type="checkbox" name="habilidades" value="tiro3">
+                            <span>🎯 Tiro de 3 puntos</span>
+                        </label>
+                        <label class="item-checkbox">
+                            <input type="checkbox" name="habilidades" value="defensa">
+                            <span>🛡️ Defensa perimetral</span>
+                        </label>
+                        <label class="item-checkbox">
+                            <input type="checkbox" name="habilidades" value="pases">
+                            <span>🎮 Pases y visión</span>
+                        </label>
+                        <label class="item-checkbox">
+                            <input type="checkbox" name="habilidades" value="velocidad">
+                            <span>⚡ Velocidad</span>
+                        </label>
+                        <label class="item-checkbox">
+                            <input type="checkbox" name="habilidades" value="rebote">
+                            <span>🏀 Rebote</span>
+                        </label>
+                        <label class="item-checkbox">
+                            <input type="checkbox" name="habilidades" value="fisico">
+                            <span>💪 Juego físico</span>
+                        </label>
+                    </div>
+                </div>
+    <section class="jugadores" id="jugadores"></section>
+            </div>
+
+            <!-- SECCIÓN 5: JUGADORES FAVORITOS -->
+            <div class="seccion">
+                <h2 class="titulo-seccion">🌟 Jugadores Favoritos</h2>
+                
+                <div class="grupo-campo">
+                    <label>
+                        <span class="icono-label">⭐ ¿Quiénes son tus ídolos? (selecciona todos los que quieras)</span>
+                    </label>
+                    <div class="lista-checkbox">
+                        <label class="item-checkbox">
+                            <input type="checkbox" name="jugadores" value="curry">
+                            <span>Stephen Curry</span>
+                        </label>
+                        <label class="item-checkbox">
+                            <input type="checkbox" name="jugadores" value="lebron">
+                            <span>LeBron James</span>
+                        </label>
+                        <label class="item-checkbox">
+                            <input type="checkbox" name="jugadores" value="jordan">
+                            <span>Michael Jordan</span>
+                        </label>
+                        <label class="item-checkbox">
+                            <input type="checkbox" name="jugadores" value="kobe">
+                            <span>Kobe Bryant</span>
+                        </label>
+                        <label class="item-checkbox">
+                            <input type="checkbox" name="jugadores" value="gasol">
+                            <span>Pau Gasol</span>
+                        </label>
+                        <label class="item-checkbox">
+                            <input type="checkbox" name="jugadores" value="durant">
+                            <span>Kevin Durant</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="buscar">
+                        <span class="icono-label">🔍 Busca otros jugadores</span>
+                    </label>
+                    <input type="search" id="buscar" name="buscar" placeholder="Buscar jugador...">
+                </div>
+    <section class="personalizacion" id="personalizacion"></section>
+            </div>
+
+            <!-- SECCIÓN 6: PERSONALIZACIÓN -->
+            <div class="seccion">
+                <h2 class="titulo-seccion">🎨 Personalización</h2>
+                
+                <div class="grupo-campo">
+                    <label for="colorFavorito">
+                        <span class="icono-label">🎨 Color favorito del uniforme</span>
+                    </label>
+                    <input type="color" id="colorFavorito" name="colorFavorito" value="#F53029">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="comentarios">
+                        <span class="icono-label">💬 Cuéntanos sobre tu experiencia con el baloncesto</span>
+                    </label>
+                    <textarea id="comentarios" name="comentarios" placeholder="Comparte tu historia, objetivos o cualquier cosa que quieras decirnos..."></textarea>
+                </div>
+
+                <div class="grupo-campo">
+                    <label class="item-checkbox" style="border: 2px solid #F53029; padding: 15px;">
+                        <input type="checkbox" name="terminos" required>
+                        <span>Acepto los términos y condiciones <span class="badge">Requerido</span></span>
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-submit">🏀 ¡Completar Registro!</button>
+        </form>
+
+        <div id="resultado" class="resultado"></div>
+    </div>
+    <script src="web.js"></script>
+    <a href="./estats.html" style="position:fixed;bottom:28px;left:20px;z-index:9999;background:linear-gradient(135deg,#F53029,#3C7A89);color:white;text-decoration:none;padding:12px 20px;border-radius:30px;font-size:16px;font-weight:bold;box-shadow:0 4px 14px rgba(0,0,0,0.35);transition:all 0.3s ease;display:flex;align-items:center;gap:8px;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 8px 20px rgba(0,0,0,0.4)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 14px rgba(0,0,0,0.35)'">📊 Estadísticas</a>
+</body>
+
+ 
+    
+   
